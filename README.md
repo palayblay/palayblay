@@ -7,6 +7,5 @@ A mastering plugin for Logic Pro that listens to your mix and builds a mastering
 
 **Latest: v0.9.10** · **[Download free at pvisionlab.com](https://pvisionlab.com/#download)** · [Product page](https://github.com/palayblay/PALAY-MIMIC) · [Reviews](https://pvisionlab.com/#reviews)
 
-Like it? [Support the project](https://pvisionlab.com/#support) with $1 to $10.
-
+Like it? [Support the project](https://pvisionlab.com/#support) 
 More plugins for music and video are in the lab. 🇬🇭
