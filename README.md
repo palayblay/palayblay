@@ -28,5 +28,7 @@ A mastering plugin for Mac and Windows (Logic Pro, Cubase, FL Studio, LUNA, Pro 
 
 **Latest: v1.0.2 · Mac + Windows** · **[Download free at pvisionlab.com](https://pvisionlab.com/#download)** · [Product page](https://github.com/palayblay/PALAY-MIMIC) · [Reviews](https://pvisionlab.com/#reviews)
 
+<a href="https://github.com/palayblay/PALAY-MIMIC"><img src="https://raw.githubusercontent.com/palayblay/PALAY-MIMIC/main/images/result.jpg" alt="PALAY MIMIC showing a master's before-and-after results" width="640"></a>
+
 Like it? [Support the project](https://pvisionlab.com/#support) 
 More plugins for music and video are in the lab. 🇬🇭
